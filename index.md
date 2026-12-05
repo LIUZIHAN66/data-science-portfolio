@@ -60,7 +60,7 @@ description: A data science portfolio featuring road collision analysis and hous
   <div class="findings">
     <section aria-labelledby="house-prices-finding">
       <h3 id="house-prices-finding">Main finding</h3>
-      <p>Median prices rose from <strong>$285,000</strong> for homes under 1,000 square feet to <strong>$860,000</strong> for homes of 3,000 square feet or more. Adding quadratic terms raised test R² from <strong>0.648 to 0.712</strong> over linear ridge.</p>
+      <p>Median prices rose from <strong>$285,000</strong> for homes under 1,000 square feet to <strong>$860,000</strong> for homes of 3,000 square feet or more. Adding quadratic terms to ridge regression raised test R² from <strong>0.648 to 0.712</strong> and reduced the average absolute price error from <strong>$135,857 to $118,490</strong> on the test set.</p>
     </section>
     <section aria-labelledby="house-prices-limitation">
       <h3 id="house-prices-limitation">Limitation</h3>
