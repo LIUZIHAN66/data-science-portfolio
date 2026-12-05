@@ -9,6 +9,14 @@
 
 ## Readability review and revision
 
+### Road collision project
+
 During a readability check on the collision project, I found that the chart caption did not explain KSI or Q1–Q4. I revised the caption to define KSI as “killed or seriously injured” and explain that Q1–Q4 group areas from lowest to highest population density.
 
 [Chart caption revision (`9925094`)](https://github.com/LIUZIHAN66/data-science-portfolio/commit/9925094345dbdda8816c98612fe16c096e218ba6)
+
+### House-price project
+
+During a self-review, I found that the showcase explained which model scored higher on R². I added the average absolute price error so readers can also see what the improvement means in dollars. On the same test sales, the error fell from $135,857 for linear ridge to $118,490 for quadratic ridge.
+
+[House-price finding revision (`9e7cf5a`)](https://github.com/LIUZIHAN66/data-science-portfolio/commit/9e7cf5ab919b64b9709ada76c92ab0759ea85d5d)
