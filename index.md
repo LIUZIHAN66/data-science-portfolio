@@ -27,7 +27,7 @@ description: A data science portfolio featuring an analysis of road surface, pop
     <a class="figure-link" href="{{ '/assets/collisions-by-density.png' | relative_url }}" aria-label="Open the full-size collision severity chart">
       <img src="{{ '/assets/collisions-by-density.png' | relative_url }}" width="2077" height="1111" alt="Unadjusted severe-collision shares on dry and wet roads across four density groups. The wet-road share is lower in the least dense group and higher in the third group.">
     </a>
-    <figcaption>England and Wales, 2021–2025. Each point shows the share of reported collisions in which someone was killed or seriously injured. The bars show 95% confidence intervals.</figcaption>
+    <figcaption>England and Wales, 2021–2025. Each point shows the percentage of reported collisions in which someone was killed or seriously injured (KSI). The four groups contain equal numbers of areas, from the least densely populated (Q1) to the most densely populated (Q4). The bars show 95% confidence intervals.</figcaption>
   </figure>
 
   <div class="findings">
