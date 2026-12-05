@@ -19,7 +19,7 @@ description: A data science portfolio featuring an analysis of road surface, pop
 </header>
 
 <article class="project" aria-labelledby="project-title">
-  <p class="project-meta">Completed group project <span aria-hidden="true">·</span> CISC7204 Team 05</p>
+  <p class="project-meta">Completed project</p>
   <h2 id="project-title">Road surface and collision severity</h2>
   <p class="question">Among police-reported injury collisions in Great Britain from 2021 to 2025, how did the share involving death or serious injury differ between dry and wet roads? Did the difference vary by population density in England and Wales?</p>
 
