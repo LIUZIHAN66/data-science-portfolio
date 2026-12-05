@@ -1,7 +1,7 @@
 ---
 layout: portfolio
 title: Zihan Liu · Data Science Portfolio
-description: A data science portfolio featuring road collision analysis and house-price regression.
+description: A data science portfolio featuring road collision analysis, house-price regression, and automobile sales visualization.
 ---
 
 <header class="intro">
@@ -15,6 +15,7 @@ description: A data science portfolio featuring road collision analysis and hous
     <li>Matplotlib</li>
     <li>Logistic regression</li>
     <li>scikit-learn</li>
+    <li>Plotly &amp; Dash</li>
     <li>Git &amp; GitHub</li>
   </ul>
 </header>
@@ -69,4 +70,30 @@ description: A data science portfolio featuring road collision analysis and hous
   </div>
 
   <a class="repo-link" href="https://github.com/LIUZIHAN66/data-science-project-assignment1">View the house-price project on GitHub</a>
+</article>
+
+<article class="project" id="automobile-sales" aria-labelledby="automobile-sales-title">
+  <p class="project-meta">Completed project · CISC7204 Assignment 2</p>
+  <h2 id="automobile-sales-title">Automobile sales during recessions</h2>
+  <p class="question">How did average automobile sales differ between recession and non-recession observations from 1980 to 2023, and which vehicle types showed the largest gaps?</p>
+
+  <figure>
+    <a class="figure-link" href="{{ '/assets/automobile-sales-by-vehicle-type.png' | relative_url }}" aria-label="Open the full-size automobile sales comparison chart">
+      <img src="{{ '/assets/automobile-sales-by-vehicle-type.png' | relative_url }}" width="1445" height="663" alt="Recession sales averages were lower for all five vehicle types. Sports cars showed the largest decline at 76.3%, and superminis the smallest at 46.2%.">
+    </a>
+    <figcaption>Each bar shows how much lower average recorded sales were during recessions, using that vehicle type’s average outside recessions as the baseline.</figcaption>
+  </figure>
+
+  <div class="findings">
+    <section aria-labelledby="automobile-sales-finding">
+      <h3 id="automobile-sales-finding">Main finding</h3>
+      <p>Average sales per observation were <strong>62.5% lower</strong> in recession records. The gap was largest for <strong>sports cars (76.3%)</strong> and smallest for <strong>superminis (46.2%)</strong>.</p>
+    </section>
+    <section aria-labelledby="automobile-sales-limitation">
+      <h3 id="automobile-sales-limitation">Limitation</h3>
+      <p>The results describe an IBM Skills Network course dataset and its assigned recession labels. Estimating changes in the wider market would require independent sales data.</p>
+    </section>
+  </div>
+
+  <a class="repo-link" href="https://github.com/LIUZIHAN66/data-science-project-assignment2">View the automobile sales project on GitHub</a>
 </article>

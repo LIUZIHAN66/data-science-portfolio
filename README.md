@@ -6,6 +6,7 @@
 
 - [Road surface and collision severity](https://github.com/LIUZIHAN66/data-science-project) studies police-reported injury collisions in Great Britain.
 - [Predicting house sale prices in King County](https://github.com/LIUZIHAN66/data-science-project-assignment1) compares three regression models for CISC7204 Assignment 1.
+- [Automobile sales during recessions](https://github.com/LIUZIHAN66/data-science-project-assignment2) visualizes sales patterns and includes a Dash dashboard for CISC7204 Assignment 2.
 
 ## Readability review and revision
 
