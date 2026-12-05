@@ -21,3 +21,9 @@ During a readability check on the collision project, I found that the chart capt
 A classmate suggested showing the average absolute prediction error in dollars to make the model comparison easier to interpret. I added both values to the portfolio. On the same test sales, the error was $135,857 for linear ridge and $118,490 for quadratic ridge.
 
 [House-price finding revision (`9e7cf5a`)](https://github.com/LIUZIHAN66/data-science-portfolio/commit/9e7cf5ab919b64b9709ada76c92ab0759ea85d5d)
+
+### Automobile sales project
+
+A readability check identified that readers could confuse the overall 62.5% gap with one of the vehicle-type bars. I added the two overall averages, 1,382 vehicles per recession observation and 3,680 per non-recession observation. I also clarified that each bar uses the non-recession average for its own vehicle type.
+
+[Automobile sales comparison revision (`8ae57a4`)](https://github.com/LIUZIHAN66/data-science-portfolio/commit/8ae57a4c29254344b4543c48cee34425142e1c21)
