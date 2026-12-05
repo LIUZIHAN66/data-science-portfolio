@@ -1,7 +1,7 @@
 ---
 layout: portfolio
 title: Zihan Liu · Data Science Portfolio
-description: A data science portfolio featuring an analysis of road surface, population density, and collision severity.
+description: A data science portfolio featuring road collision analysis and house-price regression.
 ---
 
 <header class="intro">
@@ -14,6 +14,7 @@ description: A data science portfolio featuring an analysis of road surface, pop
     <li>pandas &amp; NumPy</li>
     <li>Matplotlib</li>
     <li>Logistic regression</li>
+    <li>scikit-learn</li>
     <li>Git &amp; GitHub</li>
   </ul>
 </header>
@@ -42,4 +43,30 @@ description: A data science portfolio featuring an analysis of road surface, pop
   </div>
 
   <a class="repo-link" href="https://github.com/LIUZIHAN66/data-science-project">View the project on GitHub</a>
+</article>
+
+<article class="project" id="house-prices" aria-labelledby="house-prices-title">
+  <p class="project-meta">Completed project · CISC7204 Assignment 1</p>
+  <h2 id="house-prices-title">Predicting house sale prices in King County</h2>
+  <p class="question">For King County home sales from May 2014 to May 2015, how did sale prices vary with living area? Did additional home features and quadratic terms improve predictions on held-out sales?</p>
+
+  <figure>
+    <a class="figure-link" href="{{ '/assets/house-price-model-comparison.png' | relative_url }}" aria-label="Open the full-size house-price model comparison chart">
+      <img src="{{ '/assets/house-price-model-comparison.png' | relative_url }}" width="1445" height="629" alt="Test R squared scores of 0.491 for the living-area-only model, 0.648 for linear ridge, and 0.712 for quadratic ridge.">
+    </a>
+    <figcaption>The three models were compared on the same 3,242 sales reserved for testing. Higher R² means the model explains more of the variation in those sale prices.</figcaption>
+  </figure>
+
+  <div class="findings">
+    <section aria-labelledby="house-prices-finding">
+      <h3 id="house-prices-finding">Main finding</h3>
+      <p>Median prices rose from <strong>$285,000</strong> for homes under 1,000 square feet to <strong>$860,000</strong> for homes of 3,000 square feet or more. Adding quadratic terms raised test R² from <strong>0.648 to 0.712</strong> over linear ridge.</p>
+    </section>
+    <section aria-labelledby="house-prices-limitation">
+      <h3 id="house-prices-limitation">Limitation</h3>
+      <p>The test sales came from the same county and period as the training sales. Later sales or other counties would need their own evaluation.</p>
+    </section>
+  </div>
+
+  <a class="repo-link" href="https://github.com/LIUZIHAN66/data-science-project-assignment1">View the house-price project on GitHub</a>
 </article>
